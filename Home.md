@@ -7,7 +7,7 @@ This wiki is our central hub for documentation, meeting notes, and group resourc
 ### Important Links
 
 * **GitHub Repository:** [https://github.com/w3c-cg/udna](https://github.com/w3c-cg/udna)
-* **W3C Group Page:** [https://www.w3.org/community/udna/](https://www.w3.org/community/did-native-addr/) (Note: You may need to create this page first on the W3C site)
+* **W3C Group Page:** [https://www.w3.org/community/did-native-addr/](https://www.w3.org/community/did-native-addr/) (Note: You may need to create this page first on the W3C site)
 * **IRC Channel:** `irc.w3.org` in channel `#udna`
 
 ### How to Get Involved
