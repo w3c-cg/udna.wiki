@@ -4,4 +4,3 @@ The official specification for Universal DID-Native Addressing is a living docum
 
 * **Latest Draft:** [https://github.com/w3c-cg/udna/blob/main/spec.md](https://github.com/w3c-cg/udna/blob/main/spec.md) 
 
-For a complete history of changes, discussions, and pull requests, please visit the [GitHub repository](https://github.com/w3c-cg/udna).
